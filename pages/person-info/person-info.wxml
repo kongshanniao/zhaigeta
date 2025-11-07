@@ -1,0 +1,75 @@
+<!--pages/person-info/person-info.wxml-->
+<view class="container bg-background-light dark:bg-background-dark">
+  <header class="header bg-surface-light dark:bg-surface-dark">
+    <nav class="nav">
+      <view class="back-button">
+        <image class="icon" src="/images/arrow_back_ios_new.svg" />
+      </view>
+      <h1 class="title text-text-primary-light dark:text-text-primary-dark">预约</h1>
+      <view class="w-6"></view>
+    </nav>
+  </header>
+
+  <main class="main">
+    <view class="info-header bg-primary">
+      <image class="icon-lg" src="/images/account_circle.svg" />
+      <text class="info-header-text">人员信息</text>
+    </view>
+
+    <view class="notification bg-red-50 dark:bg-red-900/20">
+      <image class="icon" src="/images/notifications.svg" />
+      <p class="notification-text">为提高预约效率，请如实填写</p>
+    </view>
+
+    <view class="card bg-surface-light dark:bg-surface-dark">
+      <view class="card-item">
+        <label class="label text-text-primary-light dark:text-text-primary-dark" for="name">姓名</label>
+        <input class="input" id="name" placeholder="请填写" type="text" />
+      </view>
+      <view class="card-item">
+        <text class="label text-text-primary-light dark:text-text-primary-dark">门票类型</text>
+        <text class="value text-text-primary-light dark:text-text-primary-dark">参观票</text>
+      </view>
+      <view class="card-item no-border">
+        <text class="label text-text-primary-light dark:text-text-primary-dark">门票价格</text>
+        <text class="value text-primary font-semibold">免费</text>
+      </view>
+    </view>
+
+    <view class="card bg-surface-light dark:bg-surface-dark">
+      <view class="card-item no-border">
+        <label class="label text-text-primary-light dark:text-text-primary-dark" for="id-number">身份证号</label>
+        <input class="input" id="id-number" placeholder="请填写" type="text" />
+      </view>
+    </view>
+
+    <view class="id-upload-section">
+      <p class="label text-text-primary-light dark:text-text-primary-dark">身份证图</p>
+      <p class="description text-text-secondary-light dark:text-text-secondary-dark">(拍照时请对焦在证件上，证件文字要清晰)</p>
+      <view class="upload-grid">
+        <view class="upload-box">
+          <view class="icon-container">
+            <image class="icon-placeholder" src="/images/person.svg" />
+            <view class="camera-icon-wrapper">
+              <image class="camera-icon" src="/images/photo_camera.svg" />
+            </view>
+          </view>
+          <p class="upload-text text-text-secondary-light dark:text-text-secondary-dark">身份证正面照</p>
+        </view>
+        <view class="upload-box">
+          <view class="icon-container">
+            <image class="icon-placeholder" src="/images/badge.svg" />
+            <view class="camera-icon-wrapper">
+              <image class="camera-icon" src="/images/photo_camera.svg" />
+            </view>
+          </view>
+          <p class="upload-text text-text-secondary-light dark:text-text-secondary-dark">身份证背面照</p>
+        </view>
+      </view>
+    </view>
+  </main>
+
+  <footer class="footer bg-surface-light dark:bg-surface-dark">
+    <button class="submit-button bg-primary">提交预约</button>
+  </footer>
+</view>

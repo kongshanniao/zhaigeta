@@ -1,0 +1,91 @@
+:root {
+  --primary: #C83B3B;
+  --background-light: #F7F8FA;
+  --surface-light: #FFFFFF;
+  --text-primary-light: #1F2937;
+  --text-secondary-light: #6B7280;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --red-50: #fef2f2;
+  --red-200: #fecaca;
+  --red-700: #b91c1c;
+  --red-300: #fca5a5;
+  --border-radius: 8px;
+}
+
+/* For dark mode, you would typically use a media query or a class on the body */
+.dark {
+  --background-dark: #121212;
+  --surface-dark: #1E1E1E;
+  --text-primary-dark: #E5E7EB;
+  --text-secondary-dark: #9CA3AF;
+  --gray-700: #4b5563;
+  --gray-800: #1f2937;
+  --red-900-20: rgba(127, 29, 29, 0.2);
+  --red-800-30: rgba(153, 27, 27, 0.3);
+}
+
+page {
+  font-family: 'PingFang SC', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bg-background-light {
+  background-color: var(--background-light);
+}
+
+.dark .bg-background-dark {
+  background-color: var(--background-dark);
+}
+
+.bg-surface-light {
+  background-color: var(--surface-light);
+}
+
+.dark .bg-surface-dark {
+  background-color: var(--surface-dark);
+}
+
+.text-text-primary-light {
+  color: var(--text-primary-light);
+}
+
+.dark .text-text-primary-dark {
+  color: var(--text-primary-dark);
+}
+
+.text-text-secondary-light {
+  color: var(--text-secondary-light);
+}
+
+.dark .text-text-secondary-dark {
+  color: var(--text-secondary-dark);
+}
+
+.bg-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.bg-red-50 {
+  background-color: var(--red-50);
+}
+
+.dark .bg-red-900-20 {
+  background-color: var(--red-900-20);
+}
+
+.font-semibold {
+  font-weight: 600;
+}
