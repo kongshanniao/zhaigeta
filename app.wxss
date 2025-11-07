@@ -1,0 +1,35 @@
+page {
+  --primary: #ee2b2b;
+  --background-light: #f8f6f6;
+  --background-dark: #221010;
+  --text-light: #1f2937;
+  --text-dark: #f9fafb;
+  --text-secondary-light: #6b7280;
+  --text-secondary-dark: #9ca3af;
+  --card-background-light: rgba(255, 255, 255, 0.9);
+  --card-background-dark: rgba(55, 65, 81, 0.9);
+}
+
+@media (prefers-color-scheme: dark) {
+  page {
+    background-color: var(--background-dark);
+    color: var(--text-dark);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  page {
+    background-color: var(--background-light);
+    color: var(--text-light);
+  }
+}
+
+.dark-mode {
+  background-color: var(--background-dark);
+  color: var(--text-dark);
+}
+
+.light-mode {
+  background-color: var(--background-light);
+  color: var(--text-light);
+}

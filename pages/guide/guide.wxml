@@ -1,0 +1,71 @@
+<view class="container">
+  <!-- Top App Bar -->
+  <view class="app-bar">
+    <view class="app-bar-btn">
+      <image class="app-bar-icon" src="/images/arrow_back.svg" />
+    </view>
+    <text class="app-bar-title">导游导览</text>
+    <view class="app-bar-spacer"></view>
+  </view>
+
+  <!-- Map Container -->
+  <view class="map-container" style="background-image: url('/images/map.svg');"></view>
+
+  <view class="floating-ui">
+    <!-- Top Controls -->
+    <view class="top-controls">
+      <!-- Search Bar -->
+      <view class="search-bar">
+        <image class="search-icon" src="/images/search.svg" />
+        <input class="search-input" placeholder="搜索景点或路线" />
+      </view>
+
+      <!-- Filter Chips -->
+      <scroll-view class="filter-chips" scroll-x="true">
+        <block wx:for="{{filters}}" wx:key="text">
+          <view class="chip">
+            <image wx:if="{{item.icon}}" class="chip-icon" src="{{item.icon}}" />
+            <text>{{item.text}}</text>
+            <image wx:if="{{item.hasDropDown}}" class="chip-arrow" src="/images/arrow_drop_down.svg" />
+          </view>
+        </block>
+      </scroll-view>
+    </view>
+
+    <!-- Bottom Controls -->
+    <view class="bottom-controls">
+      <!-- Map Control Buttons -->
+      <view class="map-controls">
+        <view class="zoom-controls">
+          <view class="zoom-btn">
+            <image class="zoom-icon" src="/images/add.svg" />
+          </view>
+          <view class="zoom-btn">
+            <image class="zoom-icon" src="/images/remove.svg" />
+          </view>
+        </view>
+        <view class="location-btn">
+          <image class="location-icon" src="/images/my_location.svg" />
+        </view>
+      </view>
+
+      <!-- POI Info Card -->
+      <view class="poi-card">
+        <view class="poi-info">
+          <image class="poi-image" src="{{poi.imageUrl}}" />
+          <view class="poi-details">
+            <text class="poi-title">{{poi.title}}</text>
+            <text class="poi-description">{{poi.description}}</text>
+          </view>
+        </view>
+        <view class="poi-actions">
+          <button class="details-btn">查看详情</button>
+          <button class="go-btn">
+            <image class="go-icon" src="/images/navigation.svg" />
+            <text>到这里去</text>
+          </button>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
