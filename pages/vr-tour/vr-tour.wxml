@@ -1,0 +1,41 @@
+<!--pages/vr-tour/vr-tour.wxml-->
+<view class="page-container">
+  <!-- Custom Navigation Bar -->
+  <view class="custom-nav" style="padding-top: {{statusBarHeight}}px;">
+    <view class="nav-back-btn">
+      <image class="nav-back-icon" src="/images/back-arrow.png"></image>
+    </view>
+    <h1 class="nav-title">VR实景导览</h1>
+    <view class="nav-placeholder"></view>
+  </view>
+
+  <view class="main-content">
+    <view class="header-card" style="background-image: linear-gradient(0deg, rgba(34, 16, 16, 0.6) 0%, rgba(34, 16, 16, 0) 40%), url('/images/hero-image.png');">
+      <view class="header-text-content">
+        <p class="header-title">穿越时空</p>
+      </view>
+    </view>
+
+    <h2 class="section-title">精选VR目的地</h2>
+
+    <view class="destinations-list">
+      <block wx:for="{{destinations}}" wx:key="id">
+        <view class="destination-card">
+          <image class="card-image" src="{{item.image}}" mode="aspectFill"></image>
+          <view class="card-content">
+            <p class="card-title">{{item.title}}</p>
+            <view class="card-details">
+              <view class="card-text">
+                <p class="card-description">{{item.description}}</p>
+                <p class="card-tag">{{item.tag}}</p>
+              </view>
+              <button class="vr-button">
+                <text>进入VR体验</text>
+              </button>
+            </view>
+          </view>
+        </view>
+      </block>
+    </view>
+  </view>
+</view>
