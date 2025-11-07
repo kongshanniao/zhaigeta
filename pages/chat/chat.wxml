@@ -1,0 +1,52 @@
+<view class="page">
+  <!-- Top App Bar -->
+  <view class="nav-bar">
+    <view class="nav-bar-btn">
+      <image class="nav-bar-icon" src="/images/back.png" />
+    </view>
+    <text class="nav-bar-title">AI智能问答</text>
+    <view class="nav-bar-btn">
+      <image class="nav-bar-icon" src="/images/more.png" />
+    </view>
+  </view>
+
+  <!-- Chat Display Area -->
+  <scroll-view class="chat-area" scroll-y="true">
+    <block wx:for="{{messages}}" wx:key="index">
+      <view class="message-container {{item.isAI ? 'ai-message' : 'user-message'}}">
+        <image wx:if="{{item.isAI}}" class="avatar" src="{{item.avatar}}" />
+        <view class="message-content">
+          <text class="message-sender {{!item.isAI ? 'user-sender' : ''}}">{{item.sender}}</text>
+          <view class="message-bubble {{!item.isAI ? 'user-bubble' : ''}}">
+            <block wx:if="{{item.isTyping}}">
+              <view class="typing-indicator">
+                <view class="typing-dot"></view>
+                <view class="typing-dot"></view>
+                <view class="typing-dot"></view>
+              </view>
+            </block>
+            <block wx:else>
+              <text>{{item.text}}</text>
+            </block>
+          </view>
+        </view>
+        <image wx:if="{{!item.isAI}}" class="avatar" src="{{item.avatar}}" />
+      </view>
+    </block>
+
+    <!-- Suggested Questions -->
+    <view class="suggested-questions">
+      <block wx:for="{{suggestedQuestions}}" wx:key="index">
+        <view class="question-chip"><text>{{item}}</text></view>
+      </block>
+    </view>
+  </scroll-view>
+
+  <!-- Input Area -->
+  <view class="input-area">
+    <input class="input-field" placeholder="问我关于红色历史的问题..." />
+    <button class="send-button">
+      <image class="send-icon" src="/images/send.png" />
+    </button>
+  </view>
+</view>
