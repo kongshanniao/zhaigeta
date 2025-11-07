@@ -1,0 +1,15 @@
+:root {
+  --primary-color: #C83B3B;
+  --background-light: #F7F8FA;
+  --background-dark: #121212;
+  --font-family-display: 'Noto Sans SC', sans-serif;
+}
+
+page {
+  font-family: var(--font-family-display);
+  background-color: var(--background-light);
+}
+
+.dark-mode {
+  background-color: var(--background-dark);
+}

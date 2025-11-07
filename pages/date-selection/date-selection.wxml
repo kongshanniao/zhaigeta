@@ -1,0 +1,44 @@
+<view class="container">
+  <!-- Custom Header -->
+  <view class="header">
+    <image class="back-icon" src="/images/arrow_back_ios_new.svg" />
+    <text class="header-title">选择日期</text>
+  </view>
+
+  <!-- Main Content -->
+  <view class="main-content">
+    <!-- Month Selector -->
+    <view class="month-selector">
+      <image class="nav-icon" src="/images/chevron_left.svg" />
+      <text class="month-text">{{year}}.{{month < 10 ? '0' + month : month}}</text>
+      <image class="nav-icon" src="/images/chevron_right.svg" />
+    </view>
+
+    <!-- Weekday Headers -->
+    <view class="weekday-grid">
+      <text class="weekday" wx:for="{{weekdays}}" wx:key="*this">{{item}}</text>
+    </view>
+
+    <!-- Calendar Days Grid -->
+    <view class="calendar-grid">
+      <block wx:for="{{days}}" wx:key="index">
+        <view wx:if="{{item.empty}}" class="day-cell-empty"></view>
+        <view wx:else class="day-cell {{item.isToday ? 'today' : (item.status === '已约满' ? 'full' : 'available')}}">
+          <view wx:if="{{item.isToday}}" class="today-badge-wrapper">
+            <view class="today-badge">今天</view>
+          </view>
+          <text class="{{item.isToday ? 'day-number-today' : (item.status === '已约满' ? 'day-number-full' : 'day-number')}}">{{item.day}}</text>
+          <text class="{{item.isToday ? 'day-status-today' : (item.status === '已约满' ? 'day-status-full' : 'day-status')}}">{{item.status}}</text>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <!-- Footer -->
+  <view class="footer">
+    <view class="footer-btn-grid">
+      <button class="footer-btn secondary">预约记录</button>
+      <button class="footer-btn primary">个人预约</button>
+    </view>
+  </view>
+</view>
