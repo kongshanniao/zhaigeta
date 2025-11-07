@@ -1,0 +1,63 @@
+<view class="page">
+  <!-- Header -->
+  <view class="header">
+    <text class="title">红色圣地</text>
+    <image class="search-icon" src="/images/search.png" />
+  </view>
+
+  <!-- Carousel -->
+  <swiper class="carousel" indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" duration="{{500}}">
+    <swiper-item wx:for="{{carouselItems}}" wx:key="index">
+      <image src="{{item.image}}" class="carousel-image" />
+    </swiper-item>
+  </swiper>
+
+  <!-- Grid Menu -->
+  <view class="grid-menu">
+    <view class="grid-item" wx:for="{{gridMenuItems}}" wx:key="index">
+      <image src="{{item.icon}}" class="grid-icon" />
+      <text class="grid-title">{{item.title}}</text>
+      <text class="grid-subtitle">{{item.subtitle}}</text>
+    </view>
+  </view>
+
+  <!-- Red Stories -->
+  <view class="section">
+    <text class="section-title">红色故事</text>
+    <scroll-view class="stories-scroll" scroll-x="true">
+      <view class="story-item" wx:for="{{stories}}" wx:key="index">
+        <image src="{{item.image}}" class="story-image" />
+        <text class="story-title">{{item.title}}</text>
+        <text class="story-subtitle">{{item.subtitle}}</text>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- Historical Events -->
+  <view class="section">
+    <text class="section-title">历史事件</text>
+    <view class="event-list">
+      <view class="event-item" wx:for="{{historicalEvents}}" wx:key="index">
+        <view class="event-text">
+          <text class="event-title">{{item.title}}</text>
+          <text class="event-description">{{item.description}}</text>
+        </view>
+        <image src="{{item.image}}" class="event-image" />
+      </view>
+    </view>
+  </view>
+
+  <!-- Revolutionary Relics -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">革命文物</text>
+      <text class="see-more">查看更多</text>
+    </view>
+    <view class="relic-grid">
+      <view class="relic-item" wx:for="{{revolutionaryRelics}}" wx:key="index">
+        <image src="{{item.image}}" class="relic-image" />
+        <text class="relic-title">{{item.title}}</text>
+      </view>
+    </view>
+  </view>
+</view>
