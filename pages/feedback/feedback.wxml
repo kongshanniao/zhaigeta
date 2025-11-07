@@ -1,0 +1,56 @@
+<!--pages/feedback/feedback.wxml-->
+<view class="container">
+  <!-- Top App Bar -->
+  <view class="nav-bar" style="padding-top: {{menuButtonInfo.top}}px; height: {{menuButtonInfo.height}}px;">
+    <image src="/images/arrow_back_ios_new.svg" class="back-icon" bindtap="onBack" />
+    <view class="nav-bar-title">意见反馈</view>
+  </view>
+
+  <view class="main-content" style="padding-top: {{menuButtonInfo.height + menuButtonInfo.top}}px;">
+    <!-- Feedback Content Section -->
+    <view class="section">
+      <view class="section-title">反馈内容</view>
+      <view class="textarea-wrapper">
+        <textarea
+          class="feedback-textarea"
+          placeholder="说说您的想法，帮助我们变得更好。"
+          maxlength="200"
+          bindinput="onTextInput"
+        ></textarea>
+        <text class="char-counter">{{charCount}}/200</text>
+      </view>
+    </view>
+
+    <!-- Image Upload Section -->
+    <view class="section">
+      <view class="section-title">上传图片（选填）</view>
+      <view class="section-subtitle">提供截图或照片，能更好地说明问题。最多可上传3张图片。</view>
+      <view class="image-grid">
+        <block wx:for="{{uploadedImages}}" wx:key="index">
+          <view class="image-preview-wrapper">
+            <image class="image-preview" src="{{item}}" mode="aspectFill" />
+            <view class="remove-image-btn" bindtap="removeImage" data-index="{{index}}">
+              <image src="/images/close.svg" class="close-icon" />
+            </view>
+          </view>
+        </block>
+        <view class="add-image-btn" bindtap="addImage" wx:if="{{uploadedImages.length < 3}}">
+          <view class="add-image-btn-content">
+            <image src="/images/add_photo_alternate.svg" class="add-icon" />
+            <text class="add-image-text">添加图片</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- Privacy Note -->
+    <view class="privacy-note">
+      <text>您的反馈信息将被严格保密，仅用于改进我们的服务。</text>
+    </view>
+  </view>
+
+  <!-- Fixed Bottom Submit Button -->
+  <view class="submit-btn-wrapper">
+    <button class="submit-btn" disabled="{{isSubmitDisabled}}" bindtap="onSubmit">提交</button>
+  </view>
+</view>
