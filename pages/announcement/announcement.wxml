@@ -1,0 +1,73 @@
+<page-meta page-style="background-color: {{dark ? '#221010' : '#f8f6f6'}}" />
+<view class="main-container" data-weui-theme="{{theme}}">
+  <!-- Top App Bar -->
+  <view class="top-app-bar">
+    <view class="back-button" bind:tap="navigateBack">
+      <image class="icon" src="/images/arrow_back.svg" />
+    </view>
+    <text class="title">公告详情</text>
+    <view class="spacer"></view>
+  </view>
+
+  <view class="content-container">
+    <!-- Headline Text -->
+    <text class="headline-text">关于'重走长征路'主题活动的通知</text>
+
+    <!-- Meta Text -->
+    <text class="meta-text">发布时间: 2023-10-26</text>
+
+    <!-- Body Text -->
+    <text class="body-text">
+      为了缅怀革命先烈，传承红色基因，本次景区将举办“重走长征路”主题活动。活动旨在通过实地体验，深刻感悟长征精神，激发爱国热情。
+    </text>
+
+    <!-- Image -->
+    <view class="image-container">
+      <image class="announcement-image" src="/images/announcement_banner.png" mode="aspectFill" />
+    </view>
+
+    <!-- Body Text Continued -->
+    <text class="body-text">
+      活动安排如下：
+    </text>
+
+    <view class="list">
+      <view class="list-item">
+        <text class="list-item-text"><text class="list-item-strong">集合时间：</text>2023年11月11日上午9:00</text>
+      </view>
+      <view class="list-item">
+        <text class="list-item-text"><text class="list-item-strong">集合地点：</text>景区入口广场</text>
+      </view>
+      <view class="list-item">
+        <text class="list-item-text"><text class="list-item-strong">活动内容：</text>参观纪念馆、重走长征小道、聆听革命故事讲座。</text>
+      </view>
+    </view>
+
+    <!-- Video Player Component -->
+    <view class="video-player">
+      <image class="video-thumbnail" src="/images/video_thumbnail.png" mode="aspectFill" />
+      <view class="video-overlay"></view>
+      <view class="video-controls">
+        <view class="video-header">
+          <text class="video-title">活动宣传片</text>
+          <image class="icon" src="/images/fullscreen.svg" />
+        </view>
+        <view class="play-button">
+          <image class="play-icon" src="/images/play_arrow.svg" />
+        </view>
+        <view class="video-footer">
+          <image class="icon" src="/images/volume_up.svg" />
+          <view class="progress-bar-container">
+            <view class="progress-bar"></view>
+          </view>
+          <text class="time-stamp">0:42 / 2:30</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- Body Text End -->
+    <text class="body-text last-body-text">
+      请各位参与者注意着装，建议穿着舒适的运动鞋。期待您的参与，让我们共同追忆那段峥嵘岁月！
+    </text>
+  </view>
+</view>

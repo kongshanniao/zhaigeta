@@ -2,7 +2,8 @@
   "pages":[
     "pages/index/index",
     "pages/tour/tour",
-    "pages/profile/profile"
+    "pages/profile/profile",
+    "pages/announcement/announcement"
   ],
   "window":{
     "backgroundTextStyle":"light",
