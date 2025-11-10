@@ -2,6 +2,7 @@
   "pages":[
     "pages/index/index",
     "pages/tour/tour",
+    "pages/tour/detail/index",
     "pages/profile/profile"
   ],
   "window":{

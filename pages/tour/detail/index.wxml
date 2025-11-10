@@ -1,0 +1,23 @@
+<view class="container">
+  <image class="header-image" src="/images/monument.png" mode="aspectFill"></image>
+  <view class="content-container">
+    <view class="audio-player">
+      <view class="controls">
+        <image class="control-icon" src="/images/skip_previous.svg"></image>
+        <view class="play-button">
+          <image class="play-icon" src="/images/pause.svg"></image>
+        </view>
+        <image class="control-icon" src="/images/skip_next.svg"></image>
+      </view>
+      <view class="progress-bar">
+        <text class="time">1:23</text>
+        <slider class="slider" value="45" min="0" max="100" activeColor="#C9373D" backgroundColor="#E5E5E5" block-size="16"></slider>
+        <text class="time">3:40</text>
+      </view>
+    </view>
+    <view class="text-content">
+      <text class="title">{{title}}</text>
+      <text class="description">{{description}}</text>
+    </view>
+  </view>
+</view>
