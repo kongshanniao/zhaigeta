@@ -1,3 +1,26 @@
-<view>
-  <text>电子导览</text>
+<view class="container">
+  <view class="header">
+    <view class="back-button" bindtap="navigateBack">
+      <image class="icon" src="/images/arrow_back_ios_new.svg" />
+    </view>
+    <text class="title">景点导览</text>
+  </view>
+
+  <view class="main">
+    <view class="card" wx:for="{{scenicSpots}}" wx:key="id">
+      <image class="thumbnail" src="{{item.image}}" mode="aspectFill" />
+      <view class="info">
+        <view class="text-content">
+          <text class="card-title">{{item.title}}</text>
+          <text class="description">{{item.description}}</text>
+        </view>
+        <view class="button-container">
+          <button class="listen-button">
+            <image class="icon-button" src="/images/headphones.svg" />
+            <text>听导览</text>
+          </button>
+        </view>
+      </view>
+    </view>
+  </view>
 </view>
